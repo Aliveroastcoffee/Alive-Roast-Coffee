@@ -7,7 +7,7 @@ export default function AliveRoastCoffeeWebsite() {
     subscription: "https://square.link/u/cSJH8qbR",
   };
 
-  const PRICE = "$14.99";
+  const PRICE = "$18.00";
 
   const blends = [
     {
@@ -276,7 +276,7 @@ export default function AliveRoastCoffeeWebsite() {
             </div>
             <h3 className="text-2xl font-bold">3 Coffee Bundle</h3>
             <p className="mt-3 text-white/70">Colombian + Latin Blend + Espresso</p>
-            <p className="text-4xl font-bold text-yellow-400 mt-6">$39.99</p>
+            <p className="text-4xl font-bold text-yellow-400 mt-6">$49.99</p>
 
             <a
               href={SQUARE_LINKS.bundle}
@@ -292,7 +292,7 @@ export default function AliveRoastCoffeeWebsite() {
           <div className="border border-white/10 p-8 rounded-3xl">
             <h3 className="text-2xl font-bold">Coffee Subscription</h3>
             <p className="mt-3 text-white/70">Fresh coffee every month</p>
-            <p className="text-4xl font-bold text-yellow-400 mt-6">$14.99 / month</p>
+            <p className="text-4xl font-bold text-yellow-400 mt-6">$18.00 / month</p>
 
             <a
               href={SQUARE_LINKS.subscription}
